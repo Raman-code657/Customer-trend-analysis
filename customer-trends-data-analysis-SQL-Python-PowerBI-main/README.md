@@ -3,15 +3,3 @@ This project represents a complete, industry standard, end-to-end data analytics
 
 
 
-Customer-Shopping-Behavior-Analysis/
-│
-├── Business Problem Document.pdf
-├── Customer Shopping Behavior Analysis.pdf
-├── Customer-Shopping-Behavior-Analysis.pptx
-├── Customer_Shopping_Behavior_Analysis.ipynb
-├── customer_behavior_sql_queries.sql
-├── customer_behavior_dashboard.pbix
-├── customer_shopping_behavior.csv
-├── LICENSE
-└── README.md
-
